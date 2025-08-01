@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.linked.project.id="PdfExtractor" external.linked.project.path="$MODULE_DIR$/PdfExtractor" external.root.project.path="$MODULE_DIR$/PdfExtractor" external.system.id="GRADLE" external.system.module.group="com.maiereni.manuscript" external.system.module.version="1.0-SNAPSHOT" type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" LANGUAGE_LEVEL="JDK_23" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$/PdfExtractor">
+      <excludeFolder url="file://$MODULE_DIR$/PdfExtractor/.gradle" />
+      <excludeFolder url="file://$MODULE_DIR$/PdfExtractor/build" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

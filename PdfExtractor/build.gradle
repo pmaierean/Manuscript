@@ -1,0 +1,28 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.maiereni.manuscript'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation('org.slf4j:slf4j-reload4j:2.1.0-alpha1')
+    implementation('commons-io:commons-io:2.20.0')
+    implementation('commons-beanutils:commons-beanutils:1.11.0')
+    implementation('org.apache.commons:commons-lang3:3.18.0')
+    implementation('com.fasterxml.jackson.core:jackson-databind:2.19.2')
+    implementation('com.itextpdf:itextpdf:5.5.13.4')
+    implementation("net.sourceforge.tess4j:tess4j:5.16.0")
+    compileOnly('org.projectlombok:lombok:1.18.38')
+    annotationProcessor('org.projectlombok:lombok:1.18.38')
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+}
+
+test {
+    useJUnitPlatform()
+}
